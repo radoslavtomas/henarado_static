@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hena & Rado</title>
+  <meta name="description" content="Hena & Rado — Wedding Time Capsule, 13th August 2022" />
+  <meta name="author" content="Radoslav Tomas" />
+  <meta property="og:site_name" content="Hena & Rado" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hena & Rado — Wedding Time Capsule" />
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;700&family=M+PLUS+Rounded+1c:wght@300;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.184.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="navbar-brand">Hena & Rado</a>
+    <div class="navbar-controls">
+      <button class="icon-btn lang-btn" id="lang-toggle" aria-label="Switch language">
+        <img src="assets/flag_sk.png" alt="Prepnúť na slovenčinu" />
+      </button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+        <!-- icon injected by app.js -->
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Hero ────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-teaser">
+      Hena & Rado&ensp;|&ensp;<span data-i18n="headline">13th August 2022</span>&ensp;|&ensp;Vavrišovo
+    </div>
+
+    <div class="model-wrapper" id="model-container">
+      <div class="model-spinner"></div>
+    </div>
+
+    <h1 data-i18n="title">We got married! 💞</h1>
+    <p class="description" data-i18n="description">
+      On 13th August 2022 we celebrated our wedding surrounded by the people we love. This page is a little time capsule of that beautiful day.
+    </p>
+  </section>
+
+  <!-- ── Elapsed Timer ───────────────────────────────── -->
+  <section class="timer-section reveal">
+    <hr class="section-divider" />
+    <p class="timer-label" data-i18n="elapsed">Time since we said 'I do'</p>
+    <div class="timer-grid">
+      <div class="timer-box">
+        <span class="timer-value" id="count-years">0</span>
+        <span class="timer-unit" data-i18n="countdown.y">Years</span>
+      </div>
+      <div class="timer-box">
+        <span class="timer-value" id="count-days">0</span>
+        <span class="timer-unit" data-i18n="countdown.d">Days</span>
+      </div>
+      <div class="timer-box">
+        <span class="timer-value" id="count-hours">00</span>
+        <span class="timer-unit" data-i18n="countdown.h">Hours</span>
+      </div>
+      <div class="timer-box">
+        <span class="timer-value" id="count-minutes">00</span>
+        <span class="timer-unit" data-i18n="countdown.m">Minutes</span>
+      </div>
+      <div class="timer-box">
+        <span class="timer-value" id="count-seconds">00</span>
+        <span class="timer-unit" data-i18n="countdown.s">Seconds</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Photo ───────────────────────────────────────── -->
+  <section class="photo-section">
+    <hr class="section-divider reveal" />
+    <figure class="photo-card reveal">
+      <img
+        src="assets/hena-rado-weds.jpg"
+        alt="Hena & Rado wedding photo"
+        loading="lazy"
+      />
+      <figcaption data-i18n="photo_caption">Hena & Rado — 13. 08. 2022</figcaption>
+    </figure>
+  </section>
+
+  <!-- ── Footer ──────────────────────────────────────── -->
+  <footer class="footer">
+    &copy; 2022 Hena & Rado&ensp;|&ensp;3D Model &ndash;
+    <a href="https://etienne2424.wixsite.com/alfie" target="_blank" rel="noopener">
+      Alfons Serrano Carpinell
+    </a>
+  </footer>
+
+  <!-- ── App ─────────────────────────────────────────── -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

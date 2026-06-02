@@ -1,6 +1,7 @@
 import { locales } from './locales.js';
 import { initCountdown } from './countdown.js';
 import { initScene } from './three-scene.js';
+import { initSlider } from './slider.js';
 
 // ── State ──────────────────────────────────────────────
 let currentLocale = localStorage.getItem('locale') || 'en';
@@ -87,6 +88,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Three.js scene
   initScene('model-container');
+
+  // Photo slider
+  initSlider('photo-slider');
 
   // Scroll reveal
   initScrollReveal();
